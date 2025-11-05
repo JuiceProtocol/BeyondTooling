@@ -1,0 +1,18 @@
+{
+    "name": "BeyondTooling.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:63a5a7ad0fab5d242a739575319b91e2"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
