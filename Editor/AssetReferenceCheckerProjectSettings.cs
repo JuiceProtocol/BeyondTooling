@@ -80,7 +80,7 @@ namespace JuiceProtocol.BeyondTooling
 
 					if( GUILayout.Button( "Add Path" ) )
 					{
-						settings.FileExtensions.Add( "Assets/" );
+						settings.PathsToSearch.Add( "Assets/" );
 						settings.SaveSettings();
 					}
 
